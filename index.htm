@@ -1,0 +1,189 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flow Barber | Barbearia</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <a href="#inicio" class="logo">
+        <span class="coroa">♛</span>
+        <span>FLOW <strong>BARBER</strong></span>
+    </a>
+
+    <nav>
+        <a href="#inicio">Início</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#precos">Preços</a>
+        <a href="#avaliacoes">Avaliações</a>
+        <a href="#sobre">Sobre nós</a>
+        <a href="#contato">Contato</a>
+    </nav>
+
+    <a href="#contato" class="botao">Agende seu horário</a>
+</header>
+
+<main>
+
+<section id="inicio" class="inicio">
+    <div class="inicio-conteudo">
+        <p class="subtitulo">ESTILO, CONFIANÇA E ATITUDE</p>
+
+        <h1>FLOW<br><span>BARBER</span></h1>
+
+        <h3>Seu estilo, nossa missão!</h3>
+
+        <p>
+            Cortes modernos, atendimento de qualidade
+            e um ambiente feito para você.
+        </p>
+
+        <a href="#contato" class="botao">Agende seu horário</a>
+        <a href="#servicos" class="botao secundario">
+            Conheça nossos serviços
+        </a>
+    </div>
+</section>
+
+<section id="servicos" class="secao">
+    <h2>NOSSOS <span>SERVIÇOS</span></h2>
+
+    <div class="grade">
+        <div class="card servico">
+            <div class="icone">✂</div>
+            <h3>Corte masculino</h3>
+            <p>Corte moderno e personalizado.</p>
+            <strong>R$ 40,00</strong>
+        </div>
+
+        <div class="card servico">
+            <div class="icone">♟</div>
+            <h3>Barba</h3>
+            <p>Acabamento e cuidado especial.</p>
+            <strong>R$ 30,00</strong>
+        </div>
+
+        <div class="card servico">
+            <div class="icone">✂</div>
+            <h3>Corte + Barba</h3>
+            <p>Visual completo e estiloso.</p>
+            <strong>R$ 65,00</strong>
+        </div>
+
+        <div class="card servico">
+            <div class="icone">✦</div>
+            <h3>Coloração</h3>
+            <p>Renove seu visual.</p>
+            <strong>R$ 70,00</strong>
+        </div>
+
+        <div class="card servico">
+            <div class="icone">★</div>
+            <h3>Corte infantil</h3>
+            <p>Estilo para todas as idades.</p>
+            <strong>R$ 35,00</strong>
+        </div>
+    </div>
+</section>
+
+<section id="precos" class="secao">
+    <h2>TABELA DE <span>PREÇOS</span></h2>
+
+    <div class="precos-conteudo">
+        <p>✔ Qualidade em cada detalhe</p>
+        <p>✔ Atendimento personalizado</p>
+        <p>✔ Produtos de qualidade</p>
+        <p>✔ Profissionais especializados</p>
+    </div>
+</section>
+
+<section id="sobre" class="secao">
+    <h2>SOBRE A <span>FLOW BARBER</span></h2>
+
+    <div class="sobre-conteudo">
+        <p>
+            A Flow Barber é o lugar ideal para quem procura
+            estilo, qualidade e personalidade.
+        </p>
+
+        <p>
+            Nosso objetivo é oferecer uma experiência
+            diferenciada, com cortes modernos e atendimento
+            especial para cada cliente.
+        </p>
+    </div>
+</section>
+
+<section id="avaliacoes" class="secao">
+    <h2>O QUE NOSSOS <span>CLIENTES DIZEM</span></h2>
+
+    <div class="grade">
+        <div class="card avaliacao">
+            <h3>João Silva</h3>
+            <p class="estrelas">★★★★★</p>
+            <p>Excelente atendimento e corte impecável!</p>
+        </div>
+
+        <div class="card avaliacao">
+            <h3>Pedro Santos</h3>
+            <p class="estrelas">★★★★★</p>
+            <p>Ambiente moderno e profissionais excelentes!</p>
+        </div>
+
+        <div class="card avaliacao">
+            <h3>Lucas Oliveira</h3>
+            <p class="estrelas">★★★★★</p>
+            <p>Gostei muito do resultado. Recomendo!</p>
+        </div>
+    </div>
+    <p class="observacao">Avaliações demonstrativas. Substitua por avaliações reais.</p>
+</section>
+
+<section id="contato" class="secao">
+    <h2>AGENDE SEU <span>HORÁRIO</span></h2>
+
+    <form id="agendamento">
+        <input type="text" placeholder="Seu nome" required>
+
+        <select required>
+            <option value="">Escolha um serviço</option>
+            <option>Corte masculino</option>
+            <option>Barba</option>
+            <option>Corte + Barba</option>
+            <option>Coloração</option>
+            <option>Corte infantil</option>
+        </select>
+
+        <input type="date" required>
+        <input type="time" required>
+
+        <button type="submit" class="botao">
+            AGENDAR HORÁRIO
+        </button>
+    </form>
+
+    <div class="horarios">
+        <h3>HORÁRIO DE FUNCIONAMENTO</h3>
+        <p>Segunda a sexta: 09h às 19h</p>
+        <p>Sábado: 09h às 17h</p>
+        <p>Domingo: Fechado</p>
+    </div>
+</section>
+
+</main>
+
+<footer>
+    <h2>FLOW <span>BARBER</span></h2>
+    <p>Seu estilo, nossa missão!</p>
+    <p>© 2026 Flow Barber. Todos os direitos reservados.</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

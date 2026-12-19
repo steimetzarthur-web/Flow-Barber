@@ -1,0 +1,358 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --roxo: #8500ff;
+    --roxo-claro: #b44aff;
+    --preto: #080808;
+    --fundo: #151019;
+    --branco: #ffffff;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 100px;
+}
+
+body {
+    background: var(--preto);
+    color: var(--branco);
+    font-family: Arial, sans-serif;
+}
+
+/* MENU */
+
+header {
+    min-height: 85px;
+    padding: 15px 5%;
+    background: #050505;
+    border-bottom: 2px solid var(--roxo);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.logo {
+    color: white;
+    text-decoration: none;
+    font-size: 23px;
+    font-weight: bold;
+}
+
+.logo strong {
+    color: var(--roxo-claro);
+}
+
+.coroa {
+    color: var(--roxo-claro);
+    font-size: 28px;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: var(--roxo-claro);
+}
+
+/* BOTÕES */
+
+.botao {
+    display: inline-block;
+    background: var(--roxo);
+    color: white;
+    border: 1px solid var(--roxo);
+    padding: 14px 22px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+    transition: .3s;
+    font-size: 15px;
+}
+
+.botao:hover {
+    background: var(--roxo-claro);
+    box-shadow: 0 0 20px var(--roxo);
+    transform: translateY(-3px);
+}
+
+.secundario {
+    background: transparent;
+    margin-left: 8px;
+}
+
+/* INÍCIO */
+
+.inicio {
+    min-height: 580px;
+    display: flex;
+    align-items: center;
+    padding: 70px 8%;
+    background:
+        linear-gradient(90deg,
+        rgba(0,0,0,.95),
+        rgba(0,0,0,.65)),
+        url("imagens/Barbearia.jpg");
+
+    background-size: cover;
+    background-position: center;
+}
+
+.inicio-conteudo {
+    max-width: 650px;
+}
+
+.subtitulo {
+    color: var(--roxo-claro);
+    font-weight: bold;
+    letter-spacing: 4px;
+}
+
+.inicio h1 {
+    font-size: clamp(55px, 9vw, 100px);
+    line-height: .95;
+    font-weight: 900;
+    margin: 20px 0;
+}
+
+.inicio h1 span {
+    color: var(--roxo);
+}
+
+.inicio h3 {
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.inicio-conteudo > p:not(.subtitulo) {
+    color: #ddd;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+/* SEÇÕES */
+
+.secao {
+    padding: 75px 6%;
+    text-align: center;
+}
+
+.secao h2 {
+    font-size: 32px;
+    margin-bottom: 40px;
+}
+
+.secao h2 span {
+    color: var(--roxo-claro);
+}
+
+/* CARTÕES */
+
+.grade {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: var(--fundo);
+    border: 1px solid #542080;
+    border-radius: 14px;
+    padding: 28px 20px;
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    border-color: var(--roxo-claro);
+    box-shadow: 0 0 20px #8500ff55;
+}
+
+.icone {
+    font-size: 35px;
+    color: var(--roxo-claro);
+    margin-bottom: 15px;
+}
+
+.servico h3 {
+    margin-bottom: 12px;
+}
+
+.servico p {
+    color: #bbb;
+    margin-bottom: 15px;
+}
+
+.servico strong {
+    color: var(--roxo-claro);
+    font-size: 20px;
+}
+
+/* PREÇOS */
+
+#precos {
+    background: #100b15;
+}
+
+.precos-conteudo {
+    display: inline-block;
+    text-align: left;
+    line-height: 2.3;
+    font-size: 18px;
+}
+
+/* SOBRE */
+
+.sobre-conteudo {
+    max-width: 750px;
+    margin: auto;
+    color: #ccc;
+    line-height: 1.9;
+    font-size: 18px;
+}
+
+/* AVALIAÇÕES */
+
+.avaliacao h3 {
+    margin-bottom: 12px;
+}
+
+.avaliacao p {
+    color: #ccc;
+    line-height: 1.6;
+}
+
+.avaliacao .estrelas {
+    color: var(--roxo-claro);
+    font-size: 24px;
+    margin-bottom: 12px;
+}
+
+.observacao {
+    color: #888;
+    font-size: 12px;
+    margin-top: 20px;
+}
+
+/* FORMULÁRIO */
+
+#agendamento {
+    max-width: 450px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#agendamento input,
+#agendamento select {
+    padding: 16px;
+    background: #1d1723;
+    color: white;
+    border: 1px solid #542080;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+#agendamento input:focus,
+#agendamento select:focus {
+    outline: 1px solid var(--roxo-claro);
+}
+
+#agendamento button {
+    width: 100%;
+}
+
+/* HORÁRIOS */
+
+.horarios {
+    max-width: 450px;
+    margin: 45px auto 0;
+    padding: 25px;
+    background: var(--fundo);
+    border: 1px solid #542080;
+    border-radius: 12px;
+    line-height: 2;
+}
+
+/* RODAPÉ */
+
+footer {
+    background: #050505;
+    border-top: 2px solid var(--roxo);
+    text-align: center;
+    padding: 35px 15px;
+}
+
+footer h2 {
+    margin-bottom: 15px;
+}
+
+footer span {
+    color: var(--roxo-claro);
+}
+
+footer p {
+    color: #aaa;
+    margin: 10px;
+}
+
+/* CELULAR */
+
+@media (max-width: 750px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .inicio {
+        min-height: 500px;
+        padding: 60px 7%;
+        text-align: center;
+        background-position: center;
+    }
+
+    .inicio h1 {
+        font-size: 55px;
+    }
+
+    .inicio .botao {
+        display: block;
+        margin: 12px auto;
+        max-width: 280px;
+    }
+
+    .secao {
+        padding: 55px 5%;
+    }
+
+    .secao h2 {
+        font-size: 25px;
+    }
+
+    .grade {
+        grid-template-columns: 1fr;
+    }
+}
